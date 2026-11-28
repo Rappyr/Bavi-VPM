@@ -1,14 +1,14 @@
 {
-    "name": "Bavi Tools",
+    "name": "Bavi Motion Patcher",
     "id": "com.bavi.vpm",
     "url": "https://rappyr.github.io/Bavi-VPM/index.json",
     "author": {
         "name": "Bird",
         "url": "https://github.com/Rappyr"
     },
-    "description": "VRChat avatar tools by Bavi",
+    "description": "Bavi Motion Patcher, an experimental animation tool: patches motions into a VRChat avatar's controllers and expressions menu. Bavi-Geometry Tools has its own listing: https://rappyr.github.io/Bavi-Geometry-VPM/",
     "infoLink": {
-        "url": "https://github.com/Rappyr/Bavi-VPM",
+        "url": "https://github.com/Rappyr/Bavi-MotionPatcher",
         "text": "View on GitHub"
     },
     "githubRepos": [
