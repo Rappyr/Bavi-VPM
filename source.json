@@ -1,18 +1,19 @@
 {
-    "name": "Bavi Motion Patcher",
+    "name": "Bavi Utilities",
     "id": "com.bavi.vpm",
     "url": "https://rappyr.github.io/Bavi-VPM/index.json",
     "author": {
         "name": "Bird",
         "url": "https://github.com/Rappyr"
     },
-    "description": "Bavi Motion Patcher, an experimental animation tool: patches motions into a VRChat avatar's controllers and expressions menu. Bavi-Geometry Tools has its own listing: https://rappyr.github.io/Bavi-Geometry-VPM/",
+    "description": "Bavi Scene Backup: automatic backups of scenes and of the prefabs you save, against damaged files. Bavi Motion Patcher: an experimental animation tool that patches motions into a VRChat avatar's controllers and expressions menu. Bavi-Geometry Tools has its own listing: https://rappyr.github.io/Bavi-Geometry-VPM/",
     "infoLink": {
-        "url": "https://github.com/Rappyr/Bavi-MotionPatcher",
+        "url": "https://github.com/Rappyr/Bavi-VPM",
         "text": "View on GitHub"
     },
     "githubRepos": [
-        "Rappyr/Bavi-MotionPatcher"
+        "Rappyr/Bavi-MotionPatcher",
+        "Rappyr/Bavi-Scene-Backup"
     ],
     "packages": []
 }
