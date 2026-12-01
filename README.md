@@ -39,3 +39,6 @@ Patcher: a utility apart from the geometry tools.
 * It rebuilds when `source.json` changes on `main`. After releasing a package, run **Build Repo Listing** from the
   Actions tab (or `gh workflow run build-listing.yml -R Rappyr/Bavi-VPM`).
 * A utility that is not part of Bavi-Geometry Tools gets a line in `githubRepos` here.
+* The same protections as every Bavi repository: `main` cannot be force-pushed or deleted, tags cannot be moved or
+  deleted, published releases are immutable, and every action in a workflow must be pinned to an exact commit.
+  Dependabot opens one pull request a month when a pinned action has a newer version.
